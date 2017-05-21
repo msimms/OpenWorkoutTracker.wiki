@@ -59,4 +59,4 @@ GPX and TCX files can be uploaded to numerous workout tracking websites, such as
 
 ##Enabling Broadcast
 
-Broadcast is NOT enabled by default. To enable broadcast, select "Edit" from the app's main screen and the select "Settings". From the Settings screen enable "Broadcast To the Internet". You will be presented with a URL from which your friends can monitor your bike ride.
+Broadcast is NOT enabled by default. To enable broadcast, select "Edit" from the app's main screen and the select "Settings". From the Settings screen enable "Broadcast To the Internet". You will be presented with a URL from which your friends can monitor your bike ride, run, or hike.
