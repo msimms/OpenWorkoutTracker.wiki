@@ -12,6 +12,8 @@ Bluetooth low energy devices (branded as Bluetooth SMART) are supported by Strae
 
 As Bluetooth low energy devices are not backwards compatible with earlier versions of the Bluetooth specification, you will need to have a phone which implements Bluetooth SMART. The iPhone began supporting Bluetooth SMART with the introduction of the iPhone 4S in 2011.
 
+To pair with a sensor, first activate the sensor while in the proximity of your phone. Select "Edit" from the app's main screen and the select "Sensors" from the popup menu. Make sure "Scan for Bluetooth Sensors" is enabled. Any compatible sensors that are found will be listed on the table. Select any sensors that you wish to pair with. Straen will remember your selections.
+
 ## Bicycle Mounting
 
 Mount your iPhone on your bicycle in a manner that is secure. It is suggested that you mount it to either the handlebars, the handlebar stem, or aerobar extensions. When cycling and using this app, be sure to follow all applicable laws and always pay attention to the road.
