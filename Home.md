@@ -16,4 +16,8 @@ Straen respects your privacy and does not automatically export data from your ph
 
 ### Exporting an Individual Workout
 1. Navigate to the workout summary screen and select "Export", located at the bottom of the screen
-2. Select the data format. The options are [GPX](https://en.wikipedia.org/wiki/GPS_eXchange_Format), [TCX](https://en.wikipedia.org/wiki/Training_Center_XML), or CSV (Comma-Separated Value). GPX files exported by Exert App will include the gpxtcx extensions, if external sensor data is present. If you are unsure of which format to choose, select "GPX File". If the workout you are exporting does not contain any location information then the only option will be to export the data as a CSV file. This is the case when exporting strength workouts such as pull-ups, push-ups, and squats
+2. Select the data format. The options are [GPX](https://en.wikipedia.org/wiki/GPS_eXchange_Format), [TCX](https://en.wikipedia.org/wiki/Training_Center_XML), or CSV (Comma-Separated Value). GPX files exported by Straen will include the gpxtcx extensions, if external sensor data is present. If you are unsure of which format to choose, select "GPX File". If the workout you are exporting does not contain any location information then the only option will be to export the data as a CSV file. This is the case when exporting strength workouts such as pull-ups, push-ups, and squats.
+
+### Things To Do With This Data
+
+GPX and TCX files can be uploaded to numerous workout tracking websites, such as  [Strava](http://strava.com) or [Garmin Connect](http://connect.garmin.com). A CSV file exported from Straen will contain raw GPS and accelerometer data and is intended for use with Microsoft Excel. The ability to export raw data as a list of comma-separated values exists for those who wish to build their own analytic tools using the data collected on their phone.
