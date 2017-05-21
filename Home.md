@@ -57,6 +57,6 @@ Straen respects your privacy and does not automatically export data from your ph
 
 GPX and TCX files can be uploaded to numerous workout tracking websites, such as  [Strava](http://strava.com) or [Garmin Connect](http://connect.garmin.com). A CSV file exported from Straen will contain raw GPS and accelerometer data and is intended for use with Microsoft Excel. The ability to export raw data as a list of comma-separated values exists for those who wish to build their own analytic tools using the data collected on their phone.
 
-##Enabling Broadcast
+## Enabling Broadcast
 
 Broadcast is NOT enabled by default. To enable broadcast, select "Edit" from the app's main screen and the select "Settings". From the Settings screen enable "Broadcast To the Internet". You will be presented with a URL from which your friends can monitor your bike ride, run, or hike.
