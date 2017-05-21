@@ -22,3 +22,15 @@ Straen respects your privacy and does not automatically export data from your ph
 ### Things To Do With This Data
 
 GPX and TCX files can be uploaded to numerous workout tracking websites, such as  [Strava](http://strava.com) or [Garmin Connect](http://connect.garmin.com). A CSV file exported from Straen will contain raw GPS and accelerometer data and is intended for use with Microsoft Excel. The ability to export raw data as a list of comma-separated values exists for those who wish to build their own analytic tools using the data collected on their phone.
+
+## Importing a Workout Into Strava
+1. Export a workout from your phone as a GPX file by emailing it to yourself.
+2. Save the file to your computer.
+3. Log into your Strava account.
+4. Press the "Upload Activity" button in the upper right corner.
+5. Select "From File" from the menu on the left-hand side of the screen.
+6. Select "Choose Files" and locate the GPX file on your computer.
+7. Wait for the file to upload and be processed by Strava.
+8. Select "Save and View".
+
+## Importing a Workout Into Garmin Connect ==\n\n# Export a workout from your phone as a GPX file by emailing it to yourself.\n# Save the file to your computer.\n# Log into your Garmin Connect account.\n# Press the \"Upload\" button in the upper right corner.\n# Select \"Manual Upload\".\n# Select \"Choose File\".\n# Select \"Upload Activities From File\".\n\n= Exporting Summary Data =\n\n1. While on the History screen select \"Export Summary\", located in the lower-right corner.<br>\n[[File:History.png|128px|center]]\n\n2. Select the type of workout you wish to summarize.<br>\n[[File:Export Summary.png|128px|center]]\n\n3. Email the file to yourself (or someone else).
