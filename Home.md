@@ -6,6 +6,12 @@ One of the first things you'll want to do with Straen is to edit the user profil
 
 Optionally, you may also define bike profiles which are primarily used for caching sensor information, such as the wheel size which can be computed if a wheel speed sensor is paired with the app.
 
+## Pairing Bluetooth Sensors
+
+Bluetooth low energy devices (branded as Bluetooth SMART) are supported by Straen. You can use these devices to add heart-rate monitoring to your workouts or to log cadence and wheel speed data when using a bicycle.
+
+As Bluetooth low energy devices are not backwards compatible with earlier versions of the Bluetooth specification, you will need to have a phone which implements Bluetooth SMART. The iPhone began supporting Bluetooth SMART with the introduction of the iPhone 4S in 2011.
+
 ## Starting a Workout
 
 To start a workout, select "Start Workout" from the app's main screen. This will present you with a list of exercises to choose from. After you make your selection you will be taken to the screen for that exercise. From here, you can start, stop, and monitor your activity.
