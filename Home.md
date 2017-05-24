@@ -1,6 +1,6 @@
 Straen is an iPhone application that allows you to track numerous exercises, from running and cycling to strength training. Straen is designed with the belief that the data generated while using it belongs to the end user. You can use Straen without being tracked, without needing to sign up for any services, and without being presented with any form of advertising.
 
-![Main Screen](http://straen-app.com/images/Main_Screen.png)
+![Main Screen](http://straen-app.com/images/Main_Screen.png =256)
 
 ## Editing the User Profile
 
