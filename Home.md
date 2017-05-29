@@ -22,6 +22,10 @@ To pair with a sensor, first activate the sensor while in the proximity of your 
 
 Mount your iPhone on your bicycle in a manner that is secure. It is suggested that you mount it to either the handlebars, the handlebar stem, or aerobar extensions. When cycling and using this app, be sure to follow all applicable laws and always pay attention to the road.
 
+<p align="center">
+<img src="http://straen-app.com/images/Bike_Mount2.jpg" alt="Main Screen" width=256/>
+</p>
+
 ## Starting a Workout
 
 To start a workout, select "Start Workout" from the app's main screen. This will present you with a list of exercises to choose from. After you make your selection you will be taken to the screen for that exercise. From here, you can start, stop, and monitor your activity.
