@@ -23,7 +23,7 @@ To pair with a sensor, first activate the sensor while in the proximity of your 
 Mount your iPhone on your bicycle in a manner that is secure. It is suggested that you mount it to either the handlebars, the handlebar stem, or aerobar extensions. When cycling and using this app, be sure to follow all applicable laws and always pay attention to the road.
 
 <p align="center">
-<img src="http://straen-app.com/images/Bike_Mount2.jpg" alt="Bike Mount" width=256/>
+<img src="https://mikesimms.net/straen_images/Bike_Mount2.jpg" alt="Bike Mount" width=256/>
 </p>
 
 ## Starting a Workout
@@ -41,7 +41,7 @@ Straen respects your privacy and does not automatically export data from your ph
 3. Email the file to yourself (or someone else).
 
 <p align="center">
-<img src="http://straen-app.com/images/Export_Workout.png" alt="Export Menu" width=256/>
+<img src="https://mikesimms.net/straen_images/Export_Workout.png" alt="Export Menu" width=256/>
 </p>
 
 ### Importing a Workout Into Strava
