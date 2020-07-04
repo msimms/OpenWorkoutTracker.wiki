@@ -1,7 +1,7 @@
 Straen is an iPhone application that allows you to track numerous exercises, from running and cycling to strength training. Straen is designed with the belief that the data generated while using it belongs to the end user. You can use Straen without being tracked, without needing to sign up for any services, and without being presented with any form of advertising.
 
 <p align="center">
-<img src="https://mikesimms.net/straen_images/Main_Screen.png" alt="Main Screen" width=256/>
+<img src="https://mikesimms.net/straen_images/Main_Screen.jpg" alt="Main Screen" width=256/>
 </p>
 
 ## Editing the User Profile
@@ -23,7 +23,7 @@ To pair with a sensor, first activate the sensor while in the proximity of your 
 Mount your iPhone on your bicycle in a manner that is secure. It is suggested that you mount it to either the handlebars, the handlebar stem, or aerobar extensions. When cycling and using this app, be sure to follow all applicable laws and always pay attention to the road.
 
 <p align="center">
-<img src="https://mikesimms.net/straen_images/Bike_Mount2.jpg" alt="Bike Mount" width=256/>
+<img src="https://mikesimms.net/straen_images/Bike_Mount3.jpg" alt="Bike Mount" width=256/>
 </p>
 
 ## Starting a Workout
