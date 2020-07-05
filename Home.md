@@ -23,12 +23,16 @@ To pair with a sensor, first activate the sensor while in the proximity of your 
 Mount your iPhone on your bicycle in a manner that is secure. It is suggested that you mount it to either the handlebars, the handlebar stem, or aerobar extensions. When cycling and using this app, be sure to follow all applicable laws and always pay attention to the road.
 
 <p align="center">
-<img src="https://mikesimms.net/straen_images/Bike_Mount3.jpg" alt="Bike Mount" width=256/>
+<img src="https://mikesimms.net/straen_images/Bike_Mount3.jpg" alt="Bike Mount" width=512/>
 </p>
 
 ## Starting a Workout
 
 To start a workout, select "Start Workout" from the app's main screen. This will present you with a list of exercises to choose from. After you make your selection you will be taken to the screen for that exercise. From here, you can start, stop, and monitor your activity.
+
+<p align="center">
+<img src="https://mikesimms.net/straen_images/Cycling.jpg" alt="Cycling Screen" width=256/>
+</p>
 
 ## Exporting Data
 
@@ -41,7 +45,8 @@ Straen respects your privacy and does not automatically export data from your ph
 3. Email the file to yourself (or someone else).
 
 <p align="center">
-<img src="https://mikesimms.net/straen_images/Export_Workout.png" alt="Export Menu" width=256/>
+<img src="https://mikesimms.net/straen_images/Export_Workout1.jpg" alt="Export Menu" width=256/>
+<img src="https://mikesimms.net/straen_images/Export_Workout2.jpg" alt="Export Menu" width=256/>
 </p>
 
 ### Importing a Workout Into Strava
