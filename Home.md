@@ -8,8 +8,6 @@ Straen is an iPhone application that allows you to track numerous exercises, fro
 
 One of the first things you'll want to do with Straen is to edit the user profile. The data you provide here is used to refine the calorie calculations. If you have allowed the app access to [Health Kit](https://www.apple.com/ios/whats-new/health) then it can read your existing birthdate, height, and weight information so that you do not have to enter it manually. Also, when paired with Health Kit, your weight will be read each time the application starts so that this information is always up-to-date.
 
-Optionally, you may also define bike profiles which are primarily used for caching sensor information, such as the wheel size which can be computed if a wheel speed sensor is paired with the app.
-
 ## Pairing Bluetooth Sensors
 
 Bluetooth low energy devices (branded as Bluetooth SMART) are supported. You can use these devices to add heart-rate monitoring to your workouts or to log power, cadence, and wheel speed data when using a bicycle.
