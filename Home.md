@@ -33,6 +33,7 @@ Mount your iPhone on your bicycle in a manner that is secure. It is suggested th
 To start a workout, select "Start Workout" from the app's main screen. This will present you with a list of exercises to choose from. After you make your selection you will be taken to the screen for that exercise. From here, you can start, stop, and monitor your activity.
 
 <p align="center">
+<img src="https://mikesimms.net/straen_images/Select_Workout.jpg" alt="Select Workout" width=256/>
 <img src="https://mikesimms.net/straen_images/Cycling.jpg" alt="Cycling Screen" width=256/>
 </p>
 
