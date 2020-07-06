@@ -17,6 +17,7 @@ As Bluetooth low energy devices are not backwards compatible with earlier versio
 To pair with a sensor, first activate the sensor while in the proximity of your phone. Select "Edit" from the app's main screen and the select "Sensors" from the popup menu. Make sure "Scan for Bluetooth Sensors" is enabled. Any compatible sensors that are found will be listed on the table. Select any sensors that you wish to pair with. Straen will remember your selections.
 
 <p align="center">
+<img src="https://mikesimms.net/straen_images/Edit_Menu.jpg" alt="Edit Menu" width=256/>
 <img src="https://mikesimms.net/straen_images/Sensors.jpg" alt="Sensors Screen" width=256/>
 </p>
 
@@ -88,6 +89,8 @@ GPX and TCX files can be uploaded to numerous workout tracking websites, such as
 Broadcast is NOT enabled by default. To enable broadcast, select "Edit" from the app's main screen and the select "Settings". From the Settings screen enable "Broadcast To the Internet". You will be presented with a URL from which your friends can monitor your bike ride, run, or hike.
 
 ## Using the Companion Watch App
+
+An Apple Watch application was developed to serve as a companion to the iPhone app. I developed this primarily for running, as I don't like running with my phone.
 
 <p align="center">
 <img src="https://mikesimms.net/straen_images/Watch_Main.jpg" alt="Watch Main" width=256/>
