@@ -86,3 +86,15 @@ GPX and TCX files can be uploaded to numerous workout tracking websites, such as
 ## Enabling Broadcast
 
 Broadcast is NOT enabled by default. To enable broadcast, select "Edit" from the app's main screen and the select "Settings". From the Settings screen enable "Broadcast To the Internet". You will be presented with a URL from which your friends can monitor your bike ride, run, or hike.
+
+## Using the Companion Watch App
+
+<p align="center">
+<img src="https://mikesimms.net/straen_images/Watch_Main.jpg" alt="Watch Main" width=256/>
+<img src="https://mikesimms.net/straen_images/Watch_Start.jpg" alt="Watch Start" width=256/>
+</p>
+
+<p align="center">
+<img src="https://mikesimms.net/straen_images/Watch_History.jpg" alt="Watch History" width=256/>
+<img src="https://mikesimms.net/straen_images/Watch_History_Details.jpg" alt="Watch History Details" width=256/>
+</p>
