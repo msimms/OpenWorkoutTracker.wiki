@@ -92,12 +92,24 @@ Broadcast is NOT enabled by default. To enable broadcast, select "Edit" from the
 
 An Apple Watch application was developed to serve as a companion to the iPhone app. I developed this primarily for running, as I don't like running with my phone.
 
+### Starting an Activity
+
 <p align="center">
 <img src="https://mikesimms.net/straen_images/Watch_Main.jpg" alt="Watch Main" width=256/>
 <img src="https://mikesimms.net/straen_images/Watch_Start.jpg" alt="Watch Start" width=256/>
 </p>
 
+### Viewing Previous Activities
+
 <p align="center">
 <img src="https://mikesimms.net/straen_images/Watch_History.jpg" alt="Watch History" width=256/>
 <img src="https://mikesimms.net/straen_images/Watch_History_Details.jpg" alt="Watch History Details" width=256/>
 </p>
+
+### Syncing Activities With the Phone
+
+Activities are sent to the iPhone app whenever the watch app is opened, assuming the phone is paired and within range.
+
+### Live Tracking Using an LTE-Enabled Watch
+
+TODO
