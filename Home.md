@@ -1,6 +1,6 @@
-Straen is an iPhone application and Apple Watch companion app that allows you to track numerous exercises, from running and cycling to strength training.
+Straen is an iPhone app and corresponding Apple Watch companion that allows you to track numerous exercises, from running and cycling to strength training.
 
-The software is designed with the belief that the data generated while using it belongs to the user. Furthermore, nothing should be transmitted off of the device without the express consent of the user. This means that you can use this software without being tracked, without needing to sign up for any services, and without being presented with any form of advertising.
+The software is designed with the belief that the data generated from the app belongs to the user. Furthermore, nothing should be transmitted off the device without the user's express consent. This means you can use this software without being tracked, without needing to sign up for any services, and without being presented with any form of advertising.
 
 <p align="center">
 <img src="https://mikesimms.net/straen_images/Main_Screen.jpg" alt="Main Screen" width=256/>
@@ -8,9 +8,9 @@ The software is designed with the belief that the data generated while using it 
 
 ## Editing the User Profile
 
-One of the first things you'll want to do with Straen is to edit the user profile. The data you provide here is used to refine the calorie calculations.
+One of the first things you'll want to do before using the app is to edit the user profile. The data you provide here is used to refine the calorie calculations.
 
-If you have allowed the app access to [Health Kit](https://www.apple.com/ios/whats-new/health) then it can read your existing birthdate, height, and weight information so that you do not have to enter it manually. Also, when paired with Health Kit, your weight will be read each time the application starts so that this information is always up-to-date.
+If you give the app access to [Health Kit](https://www.apple.com/ios/whats-new/health) then it can read your existing birthdate, height, and weight information so that you do not have to enter it manually. Also, when paired with Apple Health Kit, your weight will be read each time the application starts so that this information is always up-to-date.
 
 ## Pairing Bluetooth Sensors
 
@@ -54,8 +54,8 @@ Straen respects your privacy and does not automatically export data from your ph
 2. Select the data format. The options are:
 * [GPX](https://en.wikipedia.org/wiki/GPS_eXchange_Format)
 * [TCX](https://en.wikipedia.org/wiki/Training_Center_XML)
-* CSV (Comma-Separated Value)
-GPX files exported by Straen will include the gpxtcx extensions, if external sensor data is present. If you are unsure of which format to choose, select **GPX File**. If the workout you are exporting does not contain any location information then the only option will be to export the data as a CSV file. This is the case when exporting strength workouts such as pull-ups, push-ups, and squats.
+* [CSV](https://en.wikipedia.org/wiki/Comma-separated_values)
+GPX files exported by Straen will include the gpxtcx extensions, if external sensor data is present. If you are unsure of which format to choose, select **GPX File**. If the workout you are exporting does not contain any location information then the only option will be a CSV file. This is the case when exporting strength workouts such as pull-ups, push-ups, and squats.
 3. Email the file to yourself (or someone else).
 
 <p align="center">
@@ -65,8 +65,8 @@ GPX files exported by Straen will include the gpxtcx extensions, if external sen
 
 ### Importing a Workout Into Strava
 
-1. Export a workout from your phone as a GPX file by emailing it to yourself.
-2. Save the file to your computer.
+1. Export a workout from your phone as a GPX or TCX file by emailing it or saving it to your iCloud drive.
+2. Save the file to your computer (or locate it in your iCloud drive).
 3. Log into your Strava account.
 4. Press the **Upload Activity** button in the upper right corner.
 5. Select **From File** from the menu on the left-hand side of the screen.
@@ -76,8 +76,8 @@ GPX files exported by Straen will include the gpxtcx extensions, if external sen
 
 ### Importing a Workout Into Garmin Connect
 
-1. Export a workout from your phone as a GPX file by emailing it to yourself.
-2. Save the file to your computer.
+1. Export a workout from your phone as a GPX or TCX file by emailing it or saving it to your iCloud drive.
+2. Save the file to your computer (or locate it in your iCloud drive).
 3. Log into your Garmin Connect account.
 4. Press the **Upload** button in the upper right corner.
 5. Select **Manual Upload**.
@@ -86,15 +86,19 @@ GPX files exported by Straen will include the gpxtcx extensions, if external sen
 
 ### Exporting Summary Data
 
-1. While on the History screen select **Export Summary**, located in the lower-right corner.
+1. While on the **History** screen select **Export Summary**, located in the lower-right corner.
 2. Select the type of workout you wish to summarize.
 3. Email the file to yourself (or someone else). Alternately, you can save it to your iCloud drive and retrieve it from another device that is signed into your iCloud account.
 
 ### Things To Do With This Data
 
-GPX and TCX files can be uploaded to numerous workout tracking websites, such as  [Strava](http://strava.com) or [Garmin Connect](http://connect.garmin.com). A CSV file exported from Straen will contain raw GPS and accelerometer data and is intended for use with Microsoft Excel. The ability to export raw data as a list of comma-separated values exists for those who wish to build their own analytic tools using the data collected on their phone.
+GPX and TCX files can be uploaded to numerous workout tracking websites, such as [Strava](http://strava.com) or [Garmin Connect](http://connect.garmin.com). A CSV file exported from Straen will contain raw GPS and accelerometer data and is intended for use with Microsoft Excel. The ability to export raw data as a list of comma-separated values exists for those who wish to build their own analytic tools using the data collected on their phone.
 
 ## Analyzing Activities
+
+Activities can be analyzed within the app by navigating to the **Summary** screen. You are automatically taken to the summary screen after stopping an activity. You can also get back to this screen by selecting **View** from the main screen, then **History**, followed by the activity you wish to view.
+
+The Summary view displays a map of the activity along with a list of all averages and superlatives, along with graphs for items such as speed, power, cadence, and heart rate (when applicable).
 
 <p align="center">
 <img src="https://mikesimms.net/straen_images/Speed.jpg" alt="Speed Graph" width=256/>
@@ -106,7 +110,7 @@ GPX and TCX files can be uploaded to numerous workout tracking websites, such as
 
 ## Enabling Broadcast
 
-Broadcast is NOT enabled by default. To enable broadcast, select **Edit** from the app's main screen and the select **Settings**. From the Settings screen enable **Broadcast To the Internet**. You will be presented with a URL from which your friends can monitor your bike ride, run, or hike.
+Broadcast is NOT enabled by default. To enable broadcast, select **Edit** from the app's main screen and the select **Settings**. From the **Settings** screen enable **Broadcast To the Internet**. You will be presented with a URL from which your friends can monitor your bike ride, run, or hike.
 
 ## Using the Companion Watch App
 
