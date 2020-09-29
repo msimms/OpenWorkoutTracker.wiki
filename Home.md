@@ -1,4 +1,6 @@
-Straen is an iPhone application and Apple Watch companion app that allows you to track numerous exercises, from running and cycling to strength training. The software is designed with the belief that the data generated while using it belongs to the user. Furthermore, nothing should be transmitted off of the device without the express consent of the user. This means that you can use this software without being tracked, without needing to sign up for any services, and without being presented with any form of advertising.
+Straen is an iPhone application and Apple Watch companion app that allows you to track numerous exercises, from running and cycling to strength training.
+
+The software is designed with the belief that the data generated while using it belongs to the user. Furthermore, nothing should be transmitted off of the device without the express consent of the user. This means that you can use this software without being tracked, without needing to sign up for any services, and without being presented with any form of advertising.
 
 <p align="center">
 <img src="https://mikesimms.net/straen_images/Main_Screen.jpg" alt="Main Screen" width=256/>
@@ -86,7 +88,7 @@ GPX files exported by Straen will include the gpxtcx extensions, if external sen
 
 1. While on the History screen select **Export Summary**, located in the lower-right corner.
 2. Select the type of workout you wish to summarize.
-3. Email the file to yourself (or someone else).
+3. Email the file to yourself (or someone else). Alternately, you can save it to your iCloud drive and retrieve it from another device that is signed into your iCloud account.
 
 ### Things To Do With This Data
 
