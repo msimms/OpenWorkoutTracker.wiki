@@ -1,6 +1,4 @@
-Straen is an iPhone application and Apple Watch companion app that allows you to track numerous exercises, from running and cycling to strength training. The software is designed with the belief that the data generated while using it belongs to the user and that it should be possible to use the apps without transmitting any data to anyone.
-
-You can use this software without being tracked, without needing to sign up for any services, and without being presented with any form of advertising.
+Straen is an iPhone application and Apple Watch companion app that allows you to track numerous exercises, from running and cycling to strength training. The software is designed with the belief that the data generated while using it belongs to the user. Furthermore, nothing should be transmitted off of the device without the express consent of the user. This means that you can use this software without being tracked, without needing to sign up for any services, and without being presented with any form of advertising.
 
 <p align="center">
 <img src="https://mikesimms.net/straen_images/Main_Screen.jpg" alt="Main Screen" width=256/>
@@ -8,15 +6,17 @@ You can use this software without being tracked, without needing to sign up for 
 
 ## Editing the User Profile
 
-One of the first things you'll want to do with Straen is to edit the user profile. The data you provide here is used to refine the calorie calculations. If you have allowed the app access to [Health Kit](https://www.apple.com/ios/whats-new/health) then it can read your existing birthdate, height, and weight information so that you do not have to enter it manually. Also, when paired with Health Kit, your weight will be read each time the application starts so that this information is always up-to-date.
+One of the first things you'll want to do with Straen is to edit the user profile. The data you provide here is used to refine the calorie calculations.
+
+If you have allowed the app access to [Health Kit](https://www.apple.com/ios/whats-new/health) then it can read your existing birthdate, height, and weight information so that you do not have to enter it manually. Also, when paired with Health Kit, your weight will be read each time the application starts so that this information is always up-to-date.
 
 ## Pairing Bluetooth Sensors
 
-Bluetooth low energy devices (branded as Bluetooth SMART) are supported. You can use these devices to add heart-rate monitoring to your workouts or to log power, cadence, and wheel speed data when using a bicycle.
+Bluetooth low energy devices (sometimes branded as Bluetooth SMART devices) are supported. You can use these devices to add heart-rate monitoring to your workouts or to log power, cadence, and wheel speed data when using a bicycle.
 
-As Bluetooth low energy devices are not backwards compatible with earlier versions of the Bluetooth specification, you will need to have a phone which implements Bluetooth SMART. The iPhone began supporting Bluetooth SMART with the introduction of the iPhone 4S in 2011.
+As Bluetooth low energy devices are not backwards compatible with earlier versions of the Bluetooth specification, you will need to have a phone which implements v4 or greater of the Bluetooth specification. The iPhone began supporting this specification with the introduction of the iPhone 4S in 2011.
 
-To pair with a sensor, first activate the sensor while in the proximity of your phone. Select **Edit** from the app's main screen and the select **Sensors** from the menu. Make sure **Scan for Bluetooth Sensors** is enabled. Any compatible sensors that are found will be listed on the table. Select any sensors that you wish to pair with. The software will remember these selections.
+To pair with a sensor, first activate the sensor while in the proximity of your phone. Next, select **Edit** from the app's main screen and the select **Sensors** from the menu. Make sure **Scan for Bluetooth Sensors** is enabled. Any compatible sensors that are found will be listed on the table. Select any sensors that you wish to pair with. The software will remember these selections.
 
 <p align="center">
 <img src="https://mikesimms.net/straen_images/Edit_Menu.jpg" alt="Edit Menu" width=256/>
@@ -48,8 +48,12 @@ Straen respects your privacy and does not automatically export data from your ph
 
 ### Exporting an Individual Workout
 
-1. Navigate to the workout summary screen and select **Export**, located at the bottom of the screen.
-2. Select the data format. The options are [GPX](https://en.wikipedia.org/wiki/GPS_eXchange_Format), [TCX](https://en.wikipedia.org/wiki/Training_Center_XML), or CSV (Comma-Separated Value). GPX files exported by Straen will include the gpxtcx extensions, if external sensor data is present. If you are unsure of which format to choose, select **GPX File**. If the workout you are exporting does not contain any location information then the only option will be to export the data as a CSV file. This is the case when exporting strength workouts such as pull-ups, push-ups, and squats.
+1. Navigate to the workout summary screen and select **Export**, located at the bottom of the screen. You are automatically taken to the summary screen after stopping an activity. You can also get back to this screen by selecting **View** from the main screen, then **History**, followed by the activity you wish to view.
+2. Select the data format. The options are:
+* [GPX](https://en.wikipedia.org/wiki/GPS_eXchange_Format)
+* [TCX](https://en.wikipedia.org/wiki/Training_Center_XML)
+* CSV (Comma-Separated Value)
+GPX files exported by Straen will include the gpxtcx extensions, if external sensor data is present. If you are unsure of which format to choose, select **GPX File**. If the workout you are exporting does not contain any location information then the only option will be to export the data as a CSV file. This is the case when exporting strength workouts such as pull-ups, push-ups, and squats.
 3. Email the file to yourself (or someone else).
 
 <p align="center">
