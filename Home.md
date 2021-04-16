@@ -6,13 +6,13 @@ The software is designed with the belief that the data generated from the app be
 <img src="https://mikesimms.net/straen_images/Main_Screen.jpg" alt="Main Screen" width=256/>
 </p>
 
-## Editing the User Profile
+# Editing the User Profile
 
 One of the first things you'll want to do before using the app is to edit the user profile. The data you provide here is used to refine the calorie calculations.
 
 If you give the app access to [Health Kit](https://www.apple.com/ios/whats-new/health) then it can read your existing birthdate, height, and weight information so that you do not have to enter it manually. Also, when paired with Apple Health Kit, your weight will be read each time the application starts so that this information is always up-to-date.
 
-## Pairing Bluetooth Sensors
+# Pairing Bluetooth Sensors
 
 Bluetooth low energy devices (sometimes branded as Bluetooth SMART devices) are supported. You can use these devices to add heart-rate monitoring to your workouts or to log power, cadence, and wheel speed data when using a bicycle.
 
@@ -25,7 +25,7 @@ To pair with a sensor, first activate the sensor while in the proximity of your 
 <img src="https://mikesimms.net/straen_images/Sensors.jpg" alt="Sensors Screen" width=256/>
 </p>
 
-## Bicycle Mounting
+# Bicycle Mounting
 
 Mount your iPhone on your bicycle in a manner that is secure. It is suggested that you mount it to either the handlebars, the handlebar stem, or aerobar extensions. When cycling and using this app, be sure to follow all applicable laws and always pay attention to the road.
 
@@ -35,7 +35,7 @@ Mount your iPhone on your bicycle in a manner that is secure. It is suggested th
 
 Personally, I use the Quad Lock system as it is the most secure mount that I have found. This is what I am using in the photograph above.
 
-## Starting a Workout
+# Starting a Workout
 
 To start a workout, select **Start Workout** from the main screen. This will present you with a list of exercises to choose from. After you make your selection you will be taken to the screen for that exercise. From here, you can start, stop, and monitor your activity.
 
@@ -44,7 +44,7 @@ To start a workout, select **Start Workout** from the main screen. This will pre
 <img src="https://mikesimms.net/straen_images/Cycling.jpg" alt="Cycling Screen" width=256/>
 </p>
 
-## Exporting Data
+# Exporting Data
 
 Straen respects your privacy and does not automatically export data from your phone. To export data from your device, you will need to follow one of the procedures given below.
 
@@ -63,7 +63,7 @@ GPX files exported by Straen will include the gpxtcx extensions, if external sen
 <img src="https://mikesimms.net/straen_images/Export_Workout2.jpg" alt="Export Menu" width=256/>
 </p>
 
-### Importing a Workout Into Strava
+## Importing a Workout Into Strava
 
 1. Export a workout from your phone as a GPX or TCX file by emailing it or saving it to your iCloud drive.
 2. Save the file to your computer (or locate it in your iCloud drive).
@@ -74,7 +74,7 @@ GPX files exported by Straen will include the gpxtcx extensions, if external sen
 7. Wait for the file to upload and be processed by Strava.
 8. Select **Save and View**.
 
-### Importing a Workout Into Garmin Connect
+## Importing a Workout Into Garmin Connect
 
 1. Export a workout from your phone as a GPX or TCX file by emailing it or saving it to your iCloud drive.
 2. Save the file to your computer (or locate it in your iCloud drive).
@@ -84,17 +84,17 @@ GPX files exported by Straen will include the gpxtcx extensions, if external sen
 6. Select **Choose File**.
 7. Select **Upload Activities From File**.
 
-### Exporting Summary Data
+## Exporting Summary Data
 
 1. While on the **History** screen select **Export Summary**, located in the lower-right corner.
 2. Select the type of workout you wish to summarize.
 3. Email the file to yourself (or someone else). Alternately, you can save it to your iCloud drive and retrieve it from another device that is signed into your iCloud account.
 
-### Things To Do With This Data
+## Things To Do With This Data
 
 GPX and TCX files can be uploaded to numerous workout tracking websites, such as [Strava](http://strava.com) or [Garmin Connect](http://connect.garmin.com). A CSV file exported from Straen will contain raw GPS and accelerometer data and is intended for use with Microsoft Excel. The ability to export raw data as a list of comma-separated values exists for those who wish to build their own analytic tools using the data collected on their phone.
 
-## Viewing Previous Activities
+# Viewing Previous Activities
 
 Activities can be analyzed within the app by navigating to the **Summary** screen. You are automatically taken to the summary screen after stopping an activity. You can also get back to this screen by selecting **View** from the main screen, then **History**, followed by the activity you wish to view.
 
@@ -108,36 +108,36 @@ The Summary view displays a map of the activity along with a list of all average
 <img src="https://mikesimms.net/straen_images/Power.jpg" alt="Power Graph" width=256/>
 </p>
 
-## Enabling Broadcast
+# Enabling Broadcast
 
 Broadcast is NOT enabled by default. To enable broadcast, select **Edit** from the app's main screen and the select **Settings**. From the **Settings** screen enable **Broadcast To the Internet**. You will be presented with a URL from which your friends can monitor your bike ride, run, or hike.
 
-## Generating Workout Plans
+# Generating Workout Plans
 
 TODO
 
-## Using the Companion Watch App
+# Using the Companion Watch App
 
 An Apple Watch application was developed to serve as a companion to the iPhone app. I developed this primarily for running, as I don't like running with my phone.
 
-### Starting an Activity
+## Starting an Activity
 
 <p align="center">
 <img src="https://mikesimms.net/straen_images/Watch_Main.jpg" alt="Watch Main" width=256/>
 <img src="https://mikesimms.net/straen_images/Watch_Start.jpg" alt="Watch Start" width=256/>
 </p>
 
-### Viewing Previous Activities
+## Viewing Previous Activities
 
 <p align="center">
 <img src="https://mikesimms.net/straen_images/Watch_History.jpg" alt="Watch History" width=256/>
 <img src="https://mikesimms.net/straen_images/Watch_History_Details.jpg" alt="Watch History Details" width=256/>
 </p>
 
-### Syncing Activities With the Phone
+## Syncing Activities With the Phone
 
 Activities are sent to the iPhone app whenever the watch app is opened, assuming the phone is paired and within range.
 
-### Live Tracking Using an LTE-Enabled Watch
+## Live Tracking Using an LTE-Enabled Watch
 
 TODO
