@@ -123,15 +123,15 @@ An Apple Watch application was developed to serve as a companion to the iPhone a
 ## Starting an Activity
 
 <p align="center">
-<img src="https://mikesimms.net/straen_images/Watch_Main.jpg" alt="Watch Main" width=256/>
-<img src="https://mikesimms.net/straen_images/Watch_Start.jpg" alt="Watch Start" width=256/>
+<img src="https://github.com/msimms/OpenWorkoutTracker/blob/master/Docs/Images/watch_main.png?raw=true" alt="Watch Main" width=256/>
+<img src="https://github.com/msimms/OpenWorkoutTracker/blob/master/Docs/Images/watch_start.png?raw=true" alt="Watch Start" width=256/>
 </p>
 
 ## Viewing Previous Activities
 
 <p align="center">
-<img src="https://mikesimms.net/straen_images/Watch_History.jpg" alt="Watch History" width=256/>
-<img src="https://mikesimms.net/straen_images/Watch_History_Details.jpg" alt="Watch History Details" width=256/>
+<img src="https://github.com/msimms/OpenWorkoutTracker/blob/master/Docs/Images/watch_history.png?raw=true" alt="Watch History" width=256/>
+<img src="https://github.com/msimms/OpenWorkoutTracker/blob/master/Docs/Images/watch_history_details.png?raw=true" alt="Watch History Details" width=256/>
 </p>
 
 ## Syncing Activities With the Phone
