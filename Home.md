@@ -3,7 +3,7 @@ Straen is an iPhone app and corresponding Apple Watch companion that allows you 
 The software is designed with the belief that the data generated from the app belongs to the user. Furthermore, nothing should be transmitted off the device without the user's express consent. This means you can use this software without being tracked, without needing to sign up for any services, and without being presented with any form of advertising.
 
 <p align="center">
-<img src="https://mikesimms.net/straen_images/Main_Screen.jpg" alt="Main Screen" width=256/>
+<img src="https://github.com/msimms/OpenWorkoutTracker/blob/master/Docs/Images/main_screen.png?raw=true" alt="Main Screen" width=256/>
 </p>
 
 # Editing the User Profile
@@ -22,7 +22,7 @@ To pair with a sensor, first activate the sensor while in the proximity of your 
 
 <p align="center">
 <img src="https://mikesimms.net/straen_images/Edit_Menu.jpg" alt="Edit Menu" width=256/>
-<img src="https://mikesimms.net/straen_images/Sensors.jpg" alt="Sensors Screen" width=256/>
+<img src="https://github.com/msimms/OpenWorkoutTracker/blob/master/Docs/Images/sensors.png?raw=true" alt="Sensors Screen" width=256/>
 </p>
 
 # Bicycle Mounting
@@ -40,8 +40,8 @@ Personally, I use the Quad Lock system as it is the most secure mount that I hav
 To start a workout, select **Start Workout** from the main screen. This will present you with a list of exercises to choose from. After you make your selection you will be taken to the screen for that exercise. From here, you can start, stop, and monitor your activity.
 
 <p align="center">
-<img src="https://mikesimms.net/straen_images/Select_Workout.jpg" alt="Select Workout" width=256/>
-<img src="https://mikesimms.net/straen_images/Cycling.jpg" alt="Cycling Screen" width=256/>
+<img src="https://github.com/msimms/OpenWorkoutTracker/blob/master/Docs/Images/select.png?raw=true" alt="Select Workout" width=256/>
+<img src="https://github.com/msimms/OpenWorkoutTracker/blob/master/Docs/Images/cycling.png?raw=true" alt="Cycling Screen" width=256/>
 </p>
 
 # Exporting Data
