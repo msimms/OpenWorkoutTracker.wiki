@@ -102,11 +102,11 @@ Activities can be analyzed within the app by navigating to the **Summary** scree
 The Summary view displays a map of the activity along with a list of all averages and superlatives, along with graphs for items such as speed, power, cadence, and heart rate (when applicable).
 
 <p align="center">
-<img src="https://mikesimms.net/straen_images/Speed.jpg" alt="Speed Graph" width=256/>
+<img src="https://github.com/msimms/OpenWorkoutTracker/blob/master/Docs/Images/speed.png?raw=true" alt="Speed Graph" width=256/>
 </p>
 
 <p align="center">
-<img src="https://mikesimms.net/straen_images/Power.jpg" alt="Power Graph" width=256/>
+<img src="https://github.com/msimms/OpenWorkoutTracker/blob/master/Docs/Images/power.png?raw=true" alt="Power Graph" width=256/>
 </p>
 
 # Enabling Broadcast
