@@ -1,4 +1,4 @@
-Straen is an iPhone app and corresponding Apple Watch companion that allows you to track numerous exercises, from running and cycling to strength training.
+Open Workout Tracker is an iPhone app and corresponding Apple Watch companion that allows you to track numerous exercises, from running and cycling to strength training.
 
 The software is designed with the belief that the data generated from the app belongs to the user. Furthermore, nothing should be transmitted off the device without the user's express consent. This means you can use this software without being tracked, without needing to sign up for any services, and without being presented with any form of advertising.
 
@@ -46,7 +46,7 @@ To start a workout, select **Start Workout** from the main screen. This will pre
 
 # Exporting Data
 
-Straen respects your privacy and does not automatically export data from your phone. To export data from your device, you will need to follow one of the procedures given below.
+Open Workout Tracker respects your privacy and does not automatically export data from your phone. To export data from your device, you will need to follow one of the procedures given below.
 
 ### Exporting an Individual Workout
 
@@ -55,8 +55,9 @@ Straen respects your privacy and does not automatically export data from your ph
 * [GPX](https://en.wikipedia.org/wiki/GPS_eXchange_Format)
 * [TCX](https://en.wikipedia.org/wiki/Training_Center_XML)
 * [CSV](https://en.wikipedia.org/wiki/Comma-separated_values)
-GPX files exported by Straen will include the gpxtcx extensions, if external sensor data is present. If you are unsure of which format to choose, select **GPX File**. If the workout you are exporting does not contain any location information then the only option will be a CSV file. This is the case when exporting strength workouts such as pull-ups, push-ups, and squats.
 3. Email the file to yourself (or someone else).
+
+Note: GPX files will include the gpxtcx extensions, if external sensor data is present. If you are unsure of which format to choose, select **GPX File**. If the workout you are exporting does not contain any location information then the only option will be a CSV file. This is the case when exporting strength workouts such as pull-ups, push-ups, and squats.
 
 <p align="center">
 <img src="https://mikesimms.net/straen_images/Export_Workout1.jpg" alt="Export Menu" width=256/>
