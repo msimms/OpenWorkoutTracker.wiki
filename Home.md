@@ -30,10 +30,10 @@ To pair with a sensor, first activate the sensor while in the proximity of your 
 Mount your iPhone on your bicycle in a manner that is secure. It is suggested that you mount it to either the handlebars, the handlebar stem, or aerobar extensions. When cycling and using this app, be sure to follow all applicable laws and always pay attention to the road.
 
 <p align="center">
-<img src="https://mikesimms.net/straen_images/Bike_Mount3.jpg" alt="Bike Mount" width=512/>
+<img src="https://github.com/msimms/OpenWorkoutTracker/blob/master/Docs/Images/bike_mount.jpg?raw=true" alt="Bike Mount" width=512/>
 </p>
 
-Personally, I use the Quad Lock system as it is the most secure mount that I have found. This is what I am using in the photograph above.
+Personally, I use the Quad Lock system as it is the most secure mount that I have found. My setup appears in the above photograph.
 
 # Starting a Workout
 
@@ -60,8 +60,8 @@ Open Workout Tracker respects your privacy and does not automatically export dat
 Note: GPX files will include the gpxtcx extensions, if external sensor data is present. If you are unsure of which format to choose, select **GPX File**. If the workout you are exporting does not contain any location information then the only option will be a CSV file. This is the case when exporting strength workouts such as pull-ups, push-ups, and squats.
 
 <p align="center">
-<img src="https://mikesimms.net/straen_images/Export_Workout1.jpg" alt="Export Menu" width=256/>
-<img src="https://mikesimms.net/straen_images/Export_Workout2.jpg" alt="Export Menu" width=256/>
+<img src="https://github.com/msimms/OpenWorkoutTracker/blob/master/Docs/Images/export_workout1.png?raw=true" alt="Export Menu" width=256/>
+<img src="https://github.com/msimms/OpenWorkoutTracker/blob/master/Docs/Images/export_workout2.png?raw=true" alt="Export Menu" width=256/>
 </p>
 
 ## Importing a Workout Into Strava
@@ -93,7 +93,7 @@ Note: GPX files will include the gpxtcx extensions, if external sensor data is p
 
 ## Things To Do With This Data
 
-GPX and TCX files can be uploaded to numerous workout tracking websites, such as [Strava](http://strava.com) or [Garmin Connect](http://connect.garmin.com). A CSV file exported from Straen will contain raw GPS and accelerometer data and is intended for use with Microsoft Excel. The ability to export raw data as a list of comma-separated values exists for those who wish to build their own analytic tools using the data collected on their phone.
+GPX and TCX files can be uploaded to numerous workout tracking websites, such as [Strava](http://strava.com) or [Garmin Connect](http://connect.garmin.com). A CSV file will contain raw GPS and accelerometer data and is intended for use with Microsoft Excel. The ability to export raw data as a list of comma-separated values exists for those who wish to build their own analytic tools using the data collected on their phone.
 
 # Viewing Previous Activities
 
