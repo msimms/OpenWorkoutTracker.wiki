@@ -55,7 +55,7 @@ Open Workout Tracker respects your privacy and does not automatically export dat
 * [GPX](https://en.wikipedia.org/wiki/GPS_eXchange_Format)
 * [TCX](https://en.wikipedia.org/wiki/Training_Center_XML)
 * [CSV](https://en.wikipedia.org/wiki/Comma-separated_values)
-3. Email the file to yourself (or someone else).
+3. Either save the file to your iCloud Drive or email the file to yourself (or someone else).
 
 Note: GPX files will include the gpxtcx extensions, if external sensor data is present. If you are unsure of which format to choose, select **GPX File**. If the workout you are exporting does not contain any location information then the only option will be a CSV file. This is the case when exporting strength workouts such as pull-ups, push-ups, and squats.
 
