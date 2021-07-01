@@ -25,24 +25,9 @@ To pair with a sensor, first activate the sensor while in the proximity of your 
 <img src="https://github.com/msimms/OpenWorkoutTracker/blob/master/Docs/Images/sensors.png?raw=true" alt="Sensors Screen" width=256/>
 </p>
 
-# Bicycle Mounting
+# [Bicycle Mounting](https://github.com/msimms/OpenWorkoutTracker/wiki/Bicycle-Mounting)
 
-Mount your iPhone on your bicycle in a manner that is secure. It is suggested that you mount it to either the handlebars, the handlebar stem, or aerobar extensions. When cycling and using this app, be sure to follow all applicable laws and always pay attention to the road.
-
-<p align="center">
-<img src="https://github.com/msimms/OpenWorkoutTracker/blob/master/Docs/Images/bike_mount.jpg?raw=true" alt="Bike Mount" width=512/>
-</p>
-
-Personally, I use the Quad Lock system as it is the most secure mount that I have found. My setup appears in the above photograph.
-
-# Starting a Workout
-
-To start a workout, select **Start Workout** from the main screen. This will present you with a list of exercises to choose from. After you make your selection you will be taken to the screen for that exercise. From here, you can start, stop, and monitor your activity.
-
-<p align="center">
-<img src="https://github.com/msimms/OpenWorkoutTracker/blob/master/Docs/Images/select.png?raw=true" alt="Select Workout" width=256/>
-<img src="https://github.com/msimms/OpenWorkoutTracker/blob/master/Docs/Images/cycling.png?raw=true" alt="Cycling Screen" width=256/>
-</p>
+# [Starting a Workout](https://github.com/msimms/OpenWorkoutTracker/wiki/Starting-a-Workout)
 
 # [Exporting Data](https://github.com/msimms/OpenWorkoutTracker/wiki/Exporting-Data)
 
