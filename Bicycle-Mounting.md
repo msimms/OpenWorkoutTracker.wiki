@@ -4,4 +4,4 @@ Mount your iPhone on your bicycle in a manner that is secure. It is suggested th
 <img src="https://github.com/msimms/OpenWorkoutTracker/blob/master/Docs/Images/bike_mount.jpg?raw=true" alt="Bike Mount" width=512/>
 </p>
 
-Personally, I use the Quad Lock system as it is the most secure mount that I have found. My setup appears in the above photograph.
+Personally, I use the [Quad Lock](https://www.quadlockcase.com/collections/shop-mounts) system as it is the most secure mount that I have found. My setup appears in the above photograph.
