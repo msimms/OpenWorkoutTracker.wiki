@@ -6,6 +6,8 @@ The software is designed with the belief that the data generated from the app be
 <img src="https://github.com/msimms/OpenWorkoutTracker/blob/master/Docs/Images/main_screen.png?raw=true" alt="Main Screen" width=256/>
 </p>
 
+# [Rationale](https://github.com/msimms/OpenWorkoutTracker/wiki/Rationale)
+
 # [Quick Start](https://github.com/msimms/OpenWorkoutTracker/wiki/Quick-Start)
 
 # [Pairing Bluetooth Sensors](https://github.com/msimms/OpenWorkoutTracker/wiki/Pairing-Bluetooth-Sensors)
